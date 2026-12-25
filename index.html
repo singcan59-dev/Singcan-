@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101322">
+  <meta name="description" content="Referensi akun Roblox, kisaran harga, dan testimoni pembeli.">
+  <title>PixelMarket — Referensi Akun Roblox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="container nav" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda"><span class="brand-icon">✦</span><span data-store-name>PixelMarket</span></a>
+      <div class="nav-links">
+        <a href="#katalog">Katalog</a>
+        <a href="#harga">Kisaran harga</a>
+        <a href="#testimoni">Testimoni</a>
+      </div>
+      <a class="button" data-whatsapp href="#kontak">Tanya via WhatsApp <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Temukan akun yang cocok</div>
+          <h1>Mulai petualanganmu dengan <span>akun Roblox</span> pilihan.</h1>
+          <p class="hero-copy">Lihat referensi jenis akun, kisaran harga, dan pengalaman pembeli sebelum bertanya. Detail akun bisa dikonfirmasi langsung.</p>
+          <div class="hero-actions">
+            <a class="button" href="#katalog">Lihat katalog <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#testimoni">Baca testimoni</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi avatar game">
+          <div class="float-tag tag-one">🎮 Pilih akunmu</div>
+          <div class="avatar-tile" aria-hidden="true">🧑‍🚀</div>
+          <div class="float-tag tag-two">✨ Siap berpetualang</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="katalog">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Pilihan akun</div>
+            <h2>Jelajahi katalog</h2>
+            <p class="section-description">Contoh tipe akun dan fitur yang tersedia. Tanyakan detail, stok, serta harga final sebelum transaksi.</p>
+          </div>
+        </div>
+        <div class="catalog-tools" id="filters" aria-label="Filter jenis akun"></div>
+        <div class="cards" id="account-cards"></div>
+        <details class="card-color-guide">
+          <summary>Panduan warna teks kartu</summary>
+          <div class="card-color-list" id="card-color-list"></div>
+        </details>
+        <details class="photo-guide">
+          <summary>Format foto akun & cara menambahkannya</summary>
+          <p>Gunakan foto milik sendiri atau yang memang boleh digunakan. Format yang disarankan: <strong>JPG/JPEG, PNG, atau WEBP</strong>, rasio <strong>3:2</strong> (contoh 1200 × 800 px), ukuran maksimal sekitar 2 MB.</p>
+          <ol>
+            <li>Buat folder <code>images</code> sejajar dengan file <code>index.html</code>.</li>
+            <li>Simpan foto, misalnya <code>akun-premium.jpg</code>, di dalam folder tersebut.</li>
+            <li>Di bagian <code>accounts</code> pada script di bawah, isi <code>image: "images/akun-premium.jpg"</code> untuk item yang sesuai. Ganti juga nama, tipe, deskripsi, dan harga di sana.</li>
+          </ol>
+          <p>Jika belum ada foto, kartu akan menampilkan ilustrasi pengganti. Perubahan katalog disimpan di file HTML, bukan melalui formulir upload.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="price-section" id="harga">
+      <div class="container">
+        <div class="eyebrow">Transparan sebelum bertanya</div>
+        <h2>Kisaran harga</h2>
+        <p class="section-description">Harga dipengaruhi isi akun, item, dan ketersediaan. Rentang berikut hanya contoh — sesuaikan dengan daftar jualmu.</p>
+        <div class="price-grid" id="price-ranges"></div>
+      </div>
+    </section>
+
+    <section id="testimoni">
+      <div class="container">
+        <div class="eyebrow">Cerita pembeli</div>
+        <h2>Testimoni pelanggan</h2>
+        <p class="section-description">Teks di bawah hanya contoh tampilan, bukan ulasan pelanggan asli. Ganti dengan testimoni yang sudah mendapat izin.</p>
+        <div class="testimonial-grid" id="testimonials"></div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <div class="container contact-box">
+        <div>
+          <div class="eyebrow">Ada yang ingin ditanyakan?</div>
+          <h2>Hubungi penjual</h2>
+          <p>Tanyakan stok, detail akun, dan metode transaksi dengan jelas. Pastikan seluruh informasi sudah sesuai sebelum melanjutkan.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button" data-whatsapp href="#">WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" data-instagram href="#">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© <span id="year"></span> <span data-store-name>PixelMarket</span></span>
+      <span>Halaman referensi independen; bukan situs resmi Roblox.</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
