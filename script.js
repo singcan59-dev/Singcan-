@@ -1,7 +1,7 @@
     // Edit bagian ini untuk mengganti katalog, harga, kontak, dan testimoni.
     const store = {
       name: "Sanzzz Store",
-      whatsapp: "087778282500",
+      whatsapp: "6287778282500",
       instagram: "akunroblox_kamu",
       priceRanges: [
         { type: "Starter", range: "Rp25.000 – Rp75.000", note: "Untuk mulai bermain dengan budget hemat." },
